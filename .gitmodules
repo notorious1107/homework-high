@@ -1,0 +1,9 @@
+[submodule "homework-all-high/homework-codex"]
+	path = homework-all-high/homework-codex
+	url = https://github.com/notorious1107/homework-all-high-codex.git
+[submodule "homework-all-high/homework-trae"]
+	path = homework-all-high/homework-trae
+	url = https://github.com/notorious1107/homework-all-high-trae.git
+[submodule "homework-all-high/homework-doubao"]
+	path = homework-all-high/homework-doubao
+	url = https://github.com/notorious1107/homework-all-high-doubao.git
